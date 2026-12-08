@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHRONOS — Catálogo de Relógios</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+
+  <header class="cabecalho">
+    <div class="conteudo">
+      <a class="logo" href="index.html">CHRONOS</a>
+      <button class="tema" type="button">Tema claro</button>
+    </div>
+  </header>
+
+     <div class="propaganda">
+      <img class="escuro" src="images/propaganda-escuro.jpg" alt="Propaganda">
+      <img class="claro" src="images/propaganda-claro.jpg" alt="Propaganda">
+     </div>
+
+  <main class="conteudo">
+    <img class="fundo escuro" src="images/fundo-escuro.jpg" alt="">
+    <img class="fundo claro" src="images/fundo-claro.jpg" alt="">
+    <h1 class="titulo">Catálogo de relógios</h1>
+
+    <div class="filtros">
+      <button class="filtro ativo" type="button" data-filtro="todos">Todos</button>
+      <button class="filtro" type="button" data-filtro="automatico">Automáticos</button>
+      <button class="filtro" type="button" data-filtro="bateria">Bateria</button>
+    </div>
+
+    <div class="grade">
+      <div class="item" data-tipo="automatico">
+        <a class="cartao" href="relogio-01.html">
+          <div class="foto"><img src="images/seiko-5-sports-srpd55.jpg" alt="Seiko 5 Sports SRPD55"></div>
+          <p class="fabricante">Seiko</p>
+          <h2>5 Sports SRPD55</h2>
+          <p class="mecanismo"><i class="bi bi-gear-fill"></i> Automático</p>
+        </a>
+      </div>
+      <div class="item" data-tipo="automatico">
+        <a class="cartao" href="relogio-02.html">
+          <div class="foto"><img src="images/orient-bambino.jpg" alt="Orient Bambino"></div>
+          <p class="fabricante">Orient</p>
+          <h2>Bambino</h2>
+          <p class="mecanismo"><i class="bi bi-gear-fill"></i> Automático</p>
+        </a>
+      </div>
+      <div class="item" data-tipo="bateria">
+        <a class="cartao" href="relogio-03.html">
+          <div class="foto"><img src="images/timex-weekender.jpg" alt="Timex Weekender"></div>
+          <p class="fabricante">Timex</p>
+          <h2>Weekender</h2>
+          <p class="mecanismo"><i class="bi bi-battery-full"></i> Bateria (quartzo)</p>
+        </a>
+      </div>
+      <div class="item" data-tipo="bateria">
+        <a class="cartao" href="relogio-04.html">
+          <div class="foto"><img src="images/bulova-lunar-pilot.jpg" alt="Bulova Lunar Pilot"></div>
+          <p class="fabricante">Bulova</p>
+          <h2>Lunar Pilot</h2>
+          <p class="mecanismo"><i class="bi bi-battery-full"></i> Bateria (quartzo)</p>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
